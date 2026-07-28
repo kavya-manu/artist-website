@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <title>Order - SabariyArts</title>
+
+    <link rel="stylesheet" 
+    href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+
+<body>
+
+<header>
+
+    <h1>SabariyArts</h1>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/gallery">Gallery</a>
+        <a href="/order">Order</a>
+    </nav>
+
+</header>
+
+
+<section class="order-section">
+
+    <h2>Request Your Custom Artwork</h2>
+
+    <p>
+        Share your photo and requirements.
+        SabariyArts will contact you to confirm
+        details, pricing, and delivery.
+    </p>
+
+
+    <div class="trust-message">
+
+        <p>
+            ✓ Handmade artwork<br>
+            ✓ Safe photo handling<br>
+            ✓ Courier delivery available
+        </p>
+
+    </div>
+
+
+
+    <form action="/submit-order" method="POST" enctype="multipart/form-data">
+
+
+        <label>Name</label>
+        <input type="text" name="name" placeholder="Your Name" required>
+
+
+
+        <label>Phone Number</label>
+        <input type="text" name="phone" placeholder="Your Phone Number" required>
+
+
+
+        <label>Delivery Address</label>
+        <textarea name="address" placeholder="Enter your address" required></textarea>
+
+
+
+        <label>Select Artwork Type</label>
+
+        <select name="artwork">
+
+            <option>Pencil Portrait</option>
+            <option>Couple Portrait</option>
+            <option>Family Portrait</option>
+            <option>Leaf Art</option>
+            <option>Custom Drawing</option>
+
+        </select>
+        <label>Portrait Size</label>
+
+        <select name="size">
+
+            <option>A4</option>
+            <option>A3</option>
+            <option>A2</option>
+            <option>Custom Size</option>
+
+        </select>
+        <label>Preferred Delivery Date</label>
+
+         <input
+            type="date"
+            id = "delivery_date"
+            name="delivery_date"
+            required>
+
+
+
+        <label>Upload Reference Photo</label>
+
+        <input type="file"
+       name="photo"
+       accept="image/*"
+       multiple
+       required>
+
+       <p class="info-note">
+        📌 Our artist will review your reference photos and contact you within 24 hours with the estimated price and completion timeline.
+        </p>
+
+
+
+        <label>Additional Requirements</label>
+
+        <textarea 
+        name="requirements"
+        placeholder="Mention size, style, or any details"></textarea>
+
+
+
+        <button type="submit">
+            Request Custom Artwork
+        </button>
+
+
+    </form>
+
+
+</section>
+<footer>
+
+    <h3>SabariyArts</h3>
+
+    <p>Handcrafted Pencil Portraits, Leaf Art & Custom Drawings</p>
+
+    <div class="footer-links">
+
+        <a href="/">Home</a>
+        <a href="/gallery">Gallery</a>
+        <a href="/order">Order</a>
+
+    </div>
+
+    <div class="footer-contact">
+
+        <p>📷 Instagram: @sabari_artzzz</p>
+
+        <p>📞 WhatsApp: +91 XXXXXXXXXX</p>
+
+        <p>📧 Email: your@email.com</p>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 SabariyArts. All Rights Reserved.
+    </p>
+
+</footer>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+
+</html>

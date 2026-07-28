@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <title>Manage Gallery - SabariyArts</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>SabariyArts - Gallery Manager</h1>
+
+    <nav>
+        <a href="/admin">Orders</a>
+        <a href="/gallery">View Gallery</a>
+        <a href="/logout">Logout</a>
+    </nav>
+
+</header>
+
+
+<section class="admin">
+
+<h2>Upload New Artwork</h2>
+
+<form action="/upload-gallery"
+      method="POST"
+      enctype="multipart/form-data">
+
+
+<select name="category">
+
+    <option value="portraits">Pencil Portraits</option>
+    <option value="leaf_art">Leaf Art</option>
+    <option value="custom">Custom Creations</option>
+
+</select>
+
+
+<br><br>
+
+
+<input type="file" name="photo" required>
+
+
+<br><br>
+
+
+<button type="submit">
+Upload Image
+</button>
+
+
+</form>
+
+
+<hr>
+
+
+<h2>Current Gallery</h2>
+
+
+{% for category, images in gallery.items() %}
+
+<h3>{{ category }}</h3>
+
+
+<div class="gallery-grid">
+
+
+{% for image in images %}
+
+<div class="gallery-item">
+
+<img src="{{ url_for('static', filename='images/' + category + '/' + image) }}"
+     width="150">
+
+
+<form action="/delete-gallery/{{ category }}/{{ image }}"
+      method="POST">
+
+<button type="submit">
+Delete
+</button>
+
+</form>
+
+
+</div>
+
+
+{% endfor %}
+
+
+</div>
+
+
+{% endfor %}
+
+
+</section>
+
+
+</body>
+
+</html>

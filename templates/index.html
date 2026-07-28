@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SabariyArts</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header>
+    <h1>SabariyArts</h1>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/gallery">Gallery</a>
+        <a href="/order">Order</a>
+    </nav>
+    </header>
+
+    <main>
+
+    <section class="hero">
+
+        <h2>
+            Handcrafted Art That Preserves Your Memories
+        </h2>
+
+        <p>
+            From realistic pencil portraits to
+            intricate leaf art and custom sketches,
+            every piece is created with precision and care.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="/order">Order Now</a>
+            <a href="/gallery">View Gallery</a>
+        </div>
+
+    </section>
+    <section class="process">
+
+    <h2>How It Works</h2>
+
+    <div class="steps">
+
+        <div class="step">
+            <h3>01</h3>
+            <h4>Upload Your Photo</h4>
+            <p>
+                Share your favorite memory with us.
+            </p>
+        </div>
+
+
+        <div class="step">
+            <h3>02</h3>
+            <h4>Confirm Details</h4>
+            <p>
+                Discuss portrait style, size, and requirements.
+            </p>
+        </div>
+
+
+        <div class="step">
+            <h3>03</h3>
+            <h4>Artwork Creation</h4>
+            <p>
+                Your portrait is carefully handcrafted.
+            </p>
+        </div>
+
+
+        <div class="step">
+            <h3>04</h3>
+            <h4>Receive Your Portrait</h4>
+            <p>
+                Your memory becomes a timeless artwork.
+            </p>
+        </div>
+
+    </div>
+
+    </section>
+    <section class="featured">
+
+    <h2>Featured Works</h2>
+
+    <div class="art-grid">
+
+        <div class="art-card">
+            <img src="{{ url_for('static', filename='images/portraits/sample1.jpeg') }}">
+        </div>
+
+        <div class="art-card">
+            <img src="{{ url_for('static', filename='images/portraits/sample2.jpeg') }}">
+        </div>
+
+        <div class="art-card">
+            <img src="{{ url_for('static', filename='images/portraits/sample3.jpeg') }}">
+        </div>
+
+    </div>
+
+    </section>
+
+    </main>
+<footer>
+
+    <h3>SabariyArts</h3>
+
+    <p>Handcrafted Pencil Portraits, Leaf Art & Custom Drawings</p>
+
+    <div class="footer-links">
+
+        <a href="/">Home</a>
+        <a href="/gallery">Gallery</a>
+        <a href="/order">Order</a>
+
+    </div>
+
+    <div class="footer-contact">
+
+        <p>📷 Instagram: @sabari_artzzz</p>
+
+        <p>📞 WhatsApp: +91 XXXXXXXXXX</p>
+
+        <p>📧 Email: your@email.com</p>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 SabariyArts. All Rights Reserved.
+    </p>
+
+</footer>
+
+</body>
+</html>

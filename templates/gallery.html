@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <title>Gallery - SabariyArts</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>SabariyArts</h1>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/gallery">Gallery</a>
+        <a href="/order">Order</a>
+    </nav>
+
+</header>
+
+<section class="gallery">
+
+    <h2>Our Creations</h2>
+
+    <!-- Pencil Portraits -->
+
+    <h3>Pencil Portraits</h3>
+
+    <div class="gallery-grid">
+
+        {% for image in portraits %}
+
+        <div class="gallery-item">
+            <img src="{{ url_for('static', filename='images/portraits/' + image) }}"
+                 alt="Pencil Portrait">
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+
+    <!-- Leaf Art -->
+
+    <h3>Leaf Art</h3>
+
+    <div class="gallery-grid">
+
+        {% for image in leafart %}
+
+        <div class="gallery-item">
+            <img src="{{ url_for('static', filename='images/leaf_art/' + image) }}"
+                 alt="Leaf Art">
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+
+    <!-- Custom Creations -->
+
+    <h3>Custom Creations</h3>
+
+    <div class="gallery-grid">
+
+        {% for image in custom %}
+
+        <div class="gallery-item">
+            <img src="{{ url_for('static', filename='images/custom/' + image) }}"
+                 alt="Custom Creation">
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+<footer>
+
+    <h3>SabariyArts</h3>
+
+    <p>Handcrafted Pencil Portraits, Leaf Art & Custom Drawings</p>
+
+    <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/gallery">Gallery</a>
+        <a href="/order">Order</a>
+    </div>
+
+    <div class="footer-contact">
+        <p>📷 Instagram: @sabari_artzzz</p>
+        <p>📞 WhatsApp: +91 XXXXXXXXXX</p>
+        <p>📧 Email: your@email.com</p>
+    </div>
+
+    <p class="copyright">
+        © 2026 SabariyArts. All Rights Reserved.
+    </p>
+
+</footer>
+
+</body>
+
+</html>
